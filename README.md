@@ -2,10 +2,12 @@
 Punctual, fast-learning Full Stack Web Developer focused on clean web apps, team collaboration and QA-driven usability.
 
 ## Contact Me
-- 🌐 Portfolio: [mdnafiulislam.info](https://www.mdnafiulislam.info/)
-- ✉️ Email: [nafiul1351@gmail.com](mailto:nafiul1351@gmail.com)
-- 📞 Phone: [+8801608377317](tel:+8801608377317)
-- 📍 Address: [Shivalaya, Manikganj, Dhaka, Bangladesh](https://www.google.com/maps/search/?api=1&query=Shivalaya,+Manikganj,+Dhaka,+Bangladesh)
+- 🌐 Portfolio: https://www.mdnafiulislam.info/
+- ✉️ Email: nafiul1351@gmail.com
+- 📞 Phone: +8801608377317
+- 📍 Address: Shivalaya, Manikganj, Dhaka, Bangladesh
+- Facebook: https://www.facebook.com/engrmdnafiulislam.135/
+- Instagram: https://www.instagram.com/engrmdnafiulislam/
 
 ## Tech Stack
 `HTML` `CSS` `JavaScript` `Vue.js` `PHP` `WordPress` `Laravel`
