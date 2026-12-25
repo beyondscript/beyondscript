@@ -1,5 +1,5 @@
 <p align="center">
-	<img src="https://github.com/beyondscript/Md.-Nafiul-Islam/blob/main/beyondscript.png" width="150" height="150" margin-left="auto" margin-right="auto">
+	<img src="https://github.com/beyondscript/beyondscript/blob/main/beyondscript.png" width="150" height="150" margin-left="auto" margin-right="auto">
 </p>
 
 # Hi, I'm Md. Nafiul Islam (Full Stack Web Developer)
