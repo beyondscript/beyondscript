@@ -6,13 +6,13 @@ Punctual, fast-learning Full Stack Web Developer focused on clean web apps, team
 - 🌐 Portfolio: [mdnafiulislam.info](https://www.mdnafiulislam.info/)
 - ✉️ Email: nafiul1351@gmail.com
 - 📞 Phone: +8801608377317
-- 📍 Shivalaya, Manikganj, Dhaka, Bangladesh
+- 📍 Address: Shivalaya, Manikganj, Dhaka, Bangladesh
 
 ## Tech Stack
-`HTML` `CSS` `JavaScript` `Vue.js` `PHP` `Laravel`
+`HTML` `CSS` `JavaScript` `Vue.js` `PHP` `WordPress` `Laravel`
 
 ## Experience
-- **Full Stack Web Developer** — PixaSoft BD (Jan 2021 – Dec 2021): Collaborated with designers, built complex apps with senior devs, and ran QA/usability testing.
+- **Full Stack Web Developer** — PixaSoft BD (Jan 2021 – Dec 2021)
 
 ## Education
 - **B.Sc. in CSE** — Daffodil International University (2020)
