@@ -7,22 +7,20 @@ Punctual, fast-learning Full Stack Web Developer focused on clean web apps, team
 
 ## Contact Me
 - Portfolio: [mdnafiulislam.info](https://www.mdnafiulislam.info/)
-- Email: [nafiul1351@gmail.com](https://mailto:nafiul1351@gmail.com)
-- Phone: [+8801608377317](https://tel:+8801608377317)
+- Email: [nafiul1351@gmail.com](mailto:nafiul1351@gmail.com)
+- Phone: +8801608377317
 - Address: [Shivalaya, Manikganj, Dhaka, Bangladesh](https://maps.app.goo.gl/udzQzusTPjYU4mHZ6/)
-- Facebook: [engrmdnafiulislam.135](https://www.facebook.com/engrmdnafiulislam.135/)
-- Instagram: [engrmdnafiulislam](https://www.instagram.com/engrmdnafiulislam/)
 
 ## Tech Stack
 `HTML` `CSS` `JavaScript` `Vue.js` `PHP` `WordPress` `Laravel`
 
 ## Special Projects
 - **Organic Store** — [organicstore.mdnafiulislam.info](https://organicstore.mdnafiulislam.info/)
-- **Zillara Village** — [mdnafiulislam.info](https://www.mdnafiulislam.info/#projects)
-- **শিবালয় প্রাথমিক বিদ্যালয়** — [mdnafiulislam.info](https://www.mdnafiulislam.info/#projects)
-- **Priyo Shop** — [mdnafiulislam.info](https://www.mdnafiulislam.info/#projects)
-- **Al-Quran** — [mdnafiulislam.info](https://www.mdnafiulislam.info/#projects)
-- **KTG Shop BD** — [mdnafiulislam.info](https://www.mdnafiulislam.info/#projects)
+- **Zillara Village** — [zillaravillage.mdnafiulislam.info](https://zillaravillage.mdnafiulislam.info/)
+- **শিবালয় প্রাথমিক বিদ্যালয়** — [shibaloyprimaryschool.mdnafiulislam.info](https://shibaloyprimaryschool.mdnafiulislam.info/)
+- **Priyo Shop** — [priyoshop.mdnafiulislam.info](https://priyoshop.mdnafiulislam.info/)
+- **Al-Quran** — [alquran.mdnafiulislam.info](https://alquran.mdnafiulislam.info/)
+- **KTG Shop BD** — [ktgshopbd.mdnafiulislam.info](https://ktgshopbd.mdnafiulislam.info/)
 
 ## Experience
 - **Full Stack Web Developer** — PixaSoft BD (Jan 2021 – Dec 2021)
