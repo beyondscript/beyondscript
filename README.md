@@ -32,7 +32,7 @@
 - **KTG Shop BD** — [ktgshopbd.mdnafiulislam.info](https://ktgshopbd.mdnafiulislam.info/)
 
 ## Contact Me
-- Portfolio: [mdnafiulislam.info](https://www.mdnafiulislam.info/)
+- Portfolio: [Md. Nafiul Islam](https://www.mdnafiulislam.info/)
 - Address: [Shivalaya, Manikganj, Dhaka, Bangladesh](https://maps.app.goo.gl/udzQzusTPjYU4mHZ6/)
 - Email: [nafiul1351@gmail.com](mailto:nafiul1351@gmail.com)
 - WhatsApp: [+8801608377317](https://wa.me/8801608377317)
