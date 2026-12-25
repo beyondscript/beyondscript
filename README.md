@@ -1,3 +1,7 @@
+<p align="center">
+	<img src="https://github.com/beyondscript/Md.-Nafiul-Islam/blob/main/public/assets/logo/favicon.png" width="120" height="120" margin-left="auto" margin-right="auto">
+</p>
+
 # Hi, I'm Md. Nafiul Islam (Full Stack Web Developer)
 Punctual, fast-learning Full Stack Web Developer focused on clean web apps, team collaboration and QA-driven usability.
 
